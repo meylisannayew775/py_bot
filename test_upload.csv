@@ -1,0 +1,5 @@
+name,time_sec,alerts,status
+Agent007,45.2,1,Победа
+Agent007,30.0,0,Победа
+Agent007,120.5,3,Поражение
+Ivan,200.0,2,Время вышло

@@ -1,0 +1,15 @@
+# Секреты
+.env
+
+# Данные пользователей
+sessions/
+agent_logs.csv
+
+# Логи
+bot_flight.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.vs/
